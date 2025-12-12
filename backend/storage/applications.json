@@ -1,0 +1,704 @@
+[
+  {
+    "id": "app_0",
+    "company": "SAP",
+    "position": "Software Engineer",
+    "status": "offer",
+    "applied_date": "2025-06-12T23:26:46.118444",
+    "response_date": "2025-06-30T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_1",
+    "company": "Salesforce",
+    "position": "Full Stack Engineer",
+    "status": "offer",
+    "applied_date": "2025-06-17T23:26:46.118444",
+    "response_date": "2025-06-24T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_2",
+    "company": "Databricks",
+    "position": "Full Stack Engineer",
+    "status": "offer",
+    "applied_date": "2025-06-22T23:26:46.118444",
+    "response_date": "2025-06-30T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_3",
+    "company": "Stripe",
+    "position": "Backend Engineer",
+    "status": "interviewing",
+    "applied_date": "2025-06-24T23:26:46.118444",
+    "response_date": "2025-07-08T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_4",
+    "company": "Spotify",
+    "position": "Data Engineer",
+    "status": "interviewing",
+    "applied_date": "2025-06-24T23:26:46.118444",
+    "response_date": "2025-07-06T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_5",
+    "company": "Robinhood",
+    "position": "ML Engineer",
+    "status": "interviewing",
+    "applied_date": "2025-06-23T23:26:46.118444",
+    "response_date": "2025-07-09T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_6",
+    "company": "Stripe",
+    "position": "Backend Engineer",
+    "status": "rejected",
+    "applied_date": "2025-06-23T23:26:46.118444",
+    "response_date": "2025-07-03T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_7",
+    "company": "Uber",
+    "position": "Backend Engineer",
+    "status": "interviewing",
+    "applied_date": "2025-06-25T23:26:46.118444",
+    "response_date": "2025-07-05T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_8",
+    "company": "SAP",
+    "position": "DevOps Engineer",
+    "status": "rejected",
+    "applied_date": "2025-06-26T23:26:46.118444",
+    "response_date": "2025-07-09T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_9",
+    "company": "Meta",
+    "position": "Software Engineer",
+    "status": "rejected",
+    "applied_date": "2025-06-29T23:26:46.118444",
+    "response_date": "2025-07-13T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_10",
+    "company": "Scale AI",
+    "position": "Software Engineer",
+    "status": "rejected",
+    "applied_date": "2025-06-27T23:26:46.118444",
+    "response_date": "2025-07-17T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_11",
+    "company": "Airbnb",
+    "position": "Frontend Engineer",
+    "status": "interviewing",
+    "applied_date": "2025-06-27T23:26:46.118444",
+    "response_date": "2025-07-14T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_12",
+    "company": "Amazon",
+    "position": "Site Reliability Engineer",
+    "status": "offer",
+    "applied_date": "2025-07-02T23:26:46.118444",
+    "response_date": "2025-07-05T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_13",
+    "company": "Robinhood",
+    "position": "ML Engineer",
+    "status": "interviewing",
+    "applied_date": "2025-07-05T23:26:46.118444",
+    "response_date": "2025-07-22T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_14",
+    "company": "Snowflake",
+    "position": "Frontend Engineer",
+    "status": "rejected",
+    "applied_date": "2025-07-04T23:26:46.118444",
+    "response_date": "2025-07-25T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_15",
+    "company": "Amazon",
+    "position": "Full Stack Engineer",
+    "status": "rejected",
+    "applied_date": "2025-07-04T23:26:46.118444",
+    "response_date": "2025-07-18T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_16",
+    "company": "Airbnb",
+    "position": "ML Engineer",
+    "status": "offer",
+    "applied_date": "2025-07-11T23:26:46.118444",
+    "response_date": "2025-07-22T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_17",
+    "company": "Cisco",
+    "position": "Frontend Engineer",
+    "status": "offer",
+    "applied_date": "2025-07-13T23:26:46.118444",
+    "response_date": "2025-07-29T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_18",
+    "company": "Amazon",
+    "position": "Frontend Engineer",
+    "status": "rejected",
+    "applied_date": "2025-07-13T23:26:46.118444",
+    "response_date": "2025-07-28T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_19",
+    "company": "Cisco",
+    "position": "ML Engineer",
+    "status": "rejected",
+    "applied_date": "2025-07-17T23:26:46.118444",
+    "response_date": "2025-07-26T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_20",
+    "company": "Robinhood",
+    "position": "Software Engineer",
+    "status": "interviewing",
+    "applied_date": "2025-07-20T23:26:46.118444",
+    "response_date": "2025-08-06T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_21",
+    "company": "Airbnb",
+    "position": "Site Reliability Engineer",
+    "status": "rejected",
+    "applied_date": "2025-07-17T23:26:46.118444",
+    "response_date": "2025-08-07T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_22",
+    "company": "OpenAI",
+    "position": "Frontend Engineer",
+    "status": "interviewing",
+    "applied_date": "2025-07-18T23:26:46.118444",
+    "response_date": "2025-08-04T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_23",
+    "company": "Microsoft",
+    "position": "Full Stack Engineer",
+    "status": "offer",
+    "applied_date": "2025-07-19T23:26:46.118444",
+    "response_date": "2025-08-08T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_24",
+    "company": "Databricks",
+    "position": "Full Stack Engineer",
+    "status": "rejected",
+    "applied_date": "2025-08-02T23:26:46.118444",
+    "response_date": "2025-08-18T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_25",
+    "company": "Robinhood",
+    "position": "Data Engineer",
+    "status": "rejected",
+    "applied_date": "2025-08-04T23:26:46.118444",
+    "response_date": "2025-08-09T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_26",
+    "company": "Apple",
+    "position": "Backend Engineer",
+    "status": "rejected",
+    "applied_date": "2025-08-13T23:26:46.118444",
+    "response_date": "2025-08-22T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_27",
+    "company": "LinkedIn",
+    "position": "Site Reliability Engineer",
+    "status": "interviewing",
+    "applied_date": "2025-08-18T23:26:46.118444",
+    "response_date": "2025-08-21T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_28",
+    "company": "Microsoft",
+    "position": "Frontend Engineer",
+    "status": "rejected",
+    "applied_date": "2025-08-20T23:26:46.118444",
+    "response_date": "2025-09-04T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_29",
+    "company": "Uber",
+    "position": "Full Stack Engineer",
+    "status": "rejected",
+    "applied_date": "2025-08-26T23:26:46.118444",
+    "response_date": "2025-09-12T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_30",
+    "company": "Twitter",
+    "position": "ML Engineer",
+    "status": "rejected",
+    "applied_date": "2025-08-23T23:26:46.118444",
+    "response_date": "2025-08-30T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_31",
+    "company": "Cisco",
+    "position": "DevOps Engineer",
+    "status": "interviewing",
+    "applied_date": "2025-09-07T23:26:46.118444",
+    "response_date": "2025-09-14T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_32",
+    "company": "Google",
+    "position": "Senior Software Engineer",
+    "status": "interviewing",
+    "applied_date": "2025-09-03T23:26:46.118444",
+    "response_date": "2025-09-14T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_33",
+    "company": "LinkedIn",
+    "position": "Backend Engineer",
+    "status": "offer",
+    "applied_date": "2025-09-06T23:26:46.118444",
+    "response_date": "2025-09-27T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_34",
+    "company": "LinkedIn",
+    "position": "Senior Software Engineer",
+    "status": "rejected",
+    "applied_date": "2025-09-03T23:26:46.118444",
+    "response_date": "2025-09-18T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_35",
+    "company": "Scale AI",
+    "position": "Software Engineer",
+    "status": "interviewing",
+    "applied_date": "2025-09-16T23:26:46.118444",
+    "response_date": "2025-10-01T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_36",
+    "company": "SAP",
+    "position": "Site Reliability Engineer",
+    "status": "offer",
+    "applied_date": "2025-09-15T23:26:46.118444",
+    "response_date": "2025-09-19T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_37",
+    "company": "Amazon",
+    "position": "Site Reliability Engineer",
+    "status": "offer",
+    "applied_date": "2025-09-12T23:26:46.118444",
+    "response_date": "2025-10-01T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_38",
+    "company": "OpenAI",
+    "position": "Backend Engineer",
+    "status": "rejected",
+    "applied_date": "2025-09-14T23:26:46.118444",
+    "response_date": "2025-09-19T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_39",
+    "company": "Snowflake",
+    "position": "Senior Software Engineer",
+    "status": "offer",
+    "applied_date": "2025-09-14T23:26:46.118444",
+    "response_date": "2025-09-21T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_40",
+    "company": "Netflix",
+    "position": "Software Engineer",
+    "status": "offer",
+    "applied_date": "2025-09-20T23:26:46.118444",
+    "response_date": "2025-09-30T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_41",
+    "company": "Twitter",
+    "position": "ML Engineer",
+    "status": "rejected",
+    "applied_date": "2025-09-17T23:26:46.118444",
+    "response_date": "2025-09-23T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_42",
+    "company": "Square",
+    "position": "Full Stack Engineer",
+    "status": "offer",
+    "applied_date": "2025-09-18T23:26:46.118444",
+    "response_date": "2025-09-28T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_43",
+    "company": "Anthropic",
+    "position": "Data Engineer",
+    "status": "interviewing",
+    "applied_date": "2025-09-22T23:26:46.118444",
+    "response_date": "2025-09-26T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_44",
+    "company": "Databricks",
+    "position": "ML Engineer",
+    "status": "interviewing",
+    "applied_date": "2025-09-24T23:26:46.118444",
+    "response_date": "2025-10-06T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_45",
+    "company": "Oracle",
+    "position": "Frontend Engineer",
+    "status": "interviewing",
+    "applied_date": "2025-10-04T23:26:46.118444",
+    "response_date": "2025-10-21T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_46",
+    "company": "Meta",
+    "position": "Software Engineer",
+    "status": "interviewing",
+    "applied_date": "2025-10-12T23:26:46.118444",
+    "response_date": "2025-10-20T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_47",
+    "company": "Databricks",
+    "position": "Software Engineer",
+    "status": "offer",
+    "applied_date": "2025-10-17T23:26:46.118444",
+    "response_date": "2025-10-23T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_48",
+    "company": "OpenAI",
+    "position": "Full Stack Engineer",
+    "status": "rejected",
+    "applied_date": "2025-10-21T23:26:46.118444",
+    "response_date": "2025-11-07T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_49",
+    "company": "LinkedIn",
+    "position": "DevOps Engineer",
+    "status": "offer",
+    "applied_date": "2025-10-21T23:26:46.118444",
+    "response_date": "2025-10-29T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_50",
+    "company": "Amazon",
+    "position": "Frontend Engineer",
+    "status": "rejected",
+    "applied_date": "2025-10-21T23:26:46.118444",
+    "response_date": "2025-11-08T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_51",
+    "company": "Coinbase",
+    "position": "DevOps Engineer",
+    "status": "interviewing",
+    "applied_date": "2025-10-24T23:26:46.118444",
+    "response_date": "2025-11-08T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_52",
+    "company": "Square",
+    "position": "Backend Engineer",
+    "status": "rejected",
+    "applied_date": "2025-11-02T23:26:46.118444",
+    "response_date": "2025-11-15T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_53",
+    "company": "Apple",
+    "position": "Site Reliability Engineer",
+    "status": "interviewing",
+    "applied_date": "2025-11-03T23:26:46.118444",
+    "response_date": "2025-11-07T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_54",
+    "company": "Apple",
+    "position": "Senior Software Engineer",
+    "status": "interviewing",
+    "applied_date": "2025-11-03T23:26:46.118444",
+    "response_date": "2025-11-19T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_55",
+    "company": "Airbnb",
+    "position": "DevOps Engineer",
+    "status": "offer",
+    "applied_date": "2025-10-29T23:26:46.118444",
+    "response_date": "2025-11-13T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_56",
+    "company": "Stripe",
+    "position": "Data Engineer",
+    "status": "interviewing",
+    "applied_date": "2025-11-09T23:26:46.118444",
+    "response_date": "2025-11-17T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_57",
+    "company": "Scale AI",
+    "position": "Frontend Engineer",
+    "status": "rejected",
+    "applied_date": "2025-11-08T23:26:46.118444",
+    "response_date": "2025-11-17T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_58",
+    "company": "Anthropic",
+    "position": "Site Reliability Engineer",
+    "status": "rejected",
+    "applied_date": "2025-11-07T23:26:46.118444",
+    "response_date": "2025-11-22T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_59",
+    "company": "Uber",
+    "position": "Senior Software Engineer",
+    "status": "offer",
+    "applied_date": "2025-11-06T23:26:46.118444",
+    "response_date": "2025-11-23T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_60",
+    "company": "Salesforce",
+    "position": "Software Engineer",
+    "status": "interviewing",
+    "applied_date": "2025-11-13T23:26:46.118444",
+    "response_date": "2025-11-20T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_61",
+    "company": "LinkedIn",
+    "position": "Software Engineer",
+    "status": "rejected",
+    "applied_date": "2025-11-17T23:26:46.118444",
+    "response_date": "2025-11-27T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_62",
+    "company": "Coinbase",
+    "position": "DevOps Engineer",
+    "status": "interviewing",
+    "applied_date": "2025-11-12T23:26:46.118444",
+    "response_date": "2025-11-25T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_63",
+    "company": "OpenAI",
+    "position": "ML Engineer",
+    "status": "rejected",
+    "applied_date": "2025-11-12T23:26:46.118444",
+    "response_date": "2025-11-29T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_64",
+    "company": "Robinhood",
+    "position": "ML Engineer",
+    "status": "offer",
+    "applied_date": "2025-11-13T23:26:46.118444",
+    "response_date": "2025-11-24T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_65",
+    "company": "VMware",
+    "position": "ML Engineer",
+    "status": "rejected",
+    "applied_date": "2025-11-23T23:26:46.118444",
+    "response_date": "2025-11-30T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_66",
+    "company": "Netflix",
+    "position": "Data Engineer",
+    "status": "rejected",
+    "applied_date": "2025-11-19T23:26:46.118444",
+    "response_date": "2025-11-23T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_67",
+    "company": "Apple",
+    "position": "Senior Software Engineer",
+    "status": "offer",
+    "applied_date": "2025-11-20T23:26:46.118444",
+    "response_date": "2025-12-01T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_68",
+    "company": "Airbnb",
+    "position": "Software Engineer",
+    "status": "applied",
+    "applied_date": "2025-11-24T23:26:46.118444",
+    "response_date": null,
+    "notes": ""
+  },
+  {
+    "id": "app_69",
+    "company": "Netflix",
+    "position": "Site Reliability Engineer",
+    "status": "rejected",
+    "applied_date": "2025-11-25T23:26:46.118444",
+    "response_date": "2025-12-03T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_70",
+    "company": "OpenAI",
+    "position": "Frontend Engineer",
+    "status": "applied",
+    "applied_date": "2025-12-01T23:26:46.118444",
+    "response_date": null,
+    "notes": ""
+  },
+  {
+    "id": "app_71",
+    "company": "Snowflake",
+    "position": "Senior Software Engineer",
+    "status": "offer",
+    "applied_date": "2025-11-29T23:26:46.118444",
+    "response_date": "2025-12-10T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_72",
+    "company": "VMware",
+    "position": "Frontend Engineer",
+    "status": "offer",
+    "applied_date": "2025-11-30T23:26:46.118444",
+    "response_date": "2025-12-18T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_73",
+    "company": "Stripe",
+    "position": "Data Engineer",
+    "status": "applied",
+    "applied_date": "2025-11-29T23:26:46.118444",
+    "response_date": null,
+    "notes": ""
+  },
+  {
+    "id": "app_74",
+    "company": "OpenAI",
+    "position": "Software Engineer",
+    "status": "rejected",
+    "applied_date": "2025-11-28T23:26:46.118444",
+    "response_date": "2025-12-12T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_75",
+    "company": "Twitter",
+    "position": "Data Engineer",
+    "status": "rejected",
+    "applied_date": "2025-11-30T23:26:46.118444",
+    "response_date": "2025-12-19T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_76",
+    "company": "Meta",
+    "position": "Frontend Engineer",
+    "status": "offer",
+    "applied_date": "2025-12-06T23:26:46.118444",
+    "response_date": "2025-12-21T23:26:46.118444",
+    "notes": ""
+  },
+  {
+    "id": "app_77",
+    "company": "Amazon",
+    "position": "ML Engineer",
+    "status": "offer",
+    "applied_date": "2025-12-06T23:26:46.118444",
+    "response_date": "2025-12-12T23:26:46.118444",
+    "notes": ""
+  }
+]
