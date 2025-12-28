@@ -1,0 +1,41 @@
+# Environment variables and secrets
+.env
+.env.*
+*.env
+
+# Credentials and keys
+**/credentials.json
+**/client_secret*.json
+*.pem
+*.key
+
+# Test files with credentials
+backend/test_email.py
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+ENV/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Storage (may contain sensitive data)
+storage/
